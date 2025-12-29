@@ -1,73 +1,73 @@
-# React + TypeScript + Vite
+# 🎙️ Wispr — Real-Time Voice-to-Text Desktop App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Wispr is a minimal, distraction-free desktop voice-to-text application built with React, TypeScript, Vite, and Tauri, powered by Deepgram’s real-time speech recognition.
 
-Currently, two official plugins are available:
+It enables users to press and speak — and instantly see accurate transcriptions appear on screen, with smooth UI feedback and intelligent auto-stop on silence.
+## ✨ Key Features
+* Real-time speech-to-text using Deepgram WebSocket streaming
+* Hold Space to record (push-to-talk experience)
+* Click-and-hold mic support
+* Live voice energy detection (mic glow reacts to speech)
+* Automatic stop on silence
+* Interim + final transcripts
+* Minimal, elegant UI focused on writing flow
+* Cross-platform desktop app via Tauri
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🧠 Why Wispr?
+Most voice-to-text tools are bloated, distracting, or browser-only.
+Wispr is designed to be:
+* Fast
+* Local-first
+* Keyboard-driven
+* Visually calm
 
-## React Compiler
+It’s ideal for:
+* Writers
+* Developers
+* Students
+* Quick note-taking
+* Hands-free dictation
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
+* Frontend: React + TypeScript + Vite
+* Desktop: Tauri
+* Speech Recognition: Deepgram Streaming API
+* Audio Processing: Web Audio API
+* Styling: Custom CSS (no UI libraries)
 
-## Expanding the ESLint configuration
+## 🎮 How It Works
+* Grant microphone permission
+* Hold Space or click the mic
+* Speak naturally
+* Text appears in real time
+* Stop speaking → auto-stop on silence
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🖼️ UI Highlights
+* Subtle animated gradients
+* Mic glow responds to voice energy
+* Clear separation between interim and final text
+* Centered, distraction-free layout
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## 🚀 Running Locally
+``` bash
+npm install
+npx tauri dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## 📦 Build Desktop App
+``` bash
+npx tauri build
 ```
+
+## 📌 Future Improvements
+* Transcript export (TXT / DOCX)
+* Multiple language support
+* Whisper-like punctuation tuning
+* Settings panel
+* Offline transcription fallback
+
+## 👤 Author
+Dhruv Bansal
+
+## ⭐ If you like this project
+Give it a ⭐ on GitHub — it really helps!
